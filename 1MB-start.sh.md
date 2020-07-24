@@ -25,8 +25,8 @@ If it errors, you probably need to edit the .sh script(s) properly.
 
 ## Download?
 
-You can view the source of the start script here: [1MB-start.sh](https://github.com/mrfdev/1MB/blob/master/Resources/Scripts/1MB-start.sh)
-You can view the source of the minecraft script here: [1MB-minecraft.sh](https://github.com/mrfdev/1MB/blob/master/Resources/Scripts/1MB-minecraft.sh)
+You can view the source of the start script here: [1MB-start.sh](https://github.com/mrfdev/1MB/blob/master/Resources/Server/1MB-start.sh)
+You can view the source of the minecraft script here: [1MB-minecraft.sh](https://github.com/mrfdev/1MB/blob/master/Resources/Server/1MB-minecraft.sh)
 
 ## Support?
 
