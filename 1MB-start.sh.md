@@ -10,7 +10,7 @@ You need both scripts.
 
 ## So, how to use this?
 
-I recommend to edit the .sh file and change some of the configuration settings. Mind you, this is made for our 1.16.§ builds, and hasn't been properly tested on other versions.
+I recommend to edit the .sh file and change some of the configuration settings. Mind you, this is made for our 1.16.1 builds, and hasn't been properly tested on other versions.
 
 This is for Minecraft 1.16.1, Spigot / Buildtools. Not for paperspigot or sponge, forge, etc. 
 This is made for our macOS / linux distros, it works for us. Your distro might be different (or a different version). We've tested the public version of this script on macOS High Sierra, Mojave, Catalina and Ubuntu 14/16/18/20 lts.
