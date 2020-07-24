@@ -23,7 +23,7 @@ If it errors, you probably need to specify the path to your java binary.
 
 ## Download?
 
-You can view the source of the script here: [1MB-BuildTools.sh](https://github.com/mrfdev/1MB/blob/master/Resources/Scripts/1MB-BuildTools.sh)
+You can view the source of the script here: [1MB-BuildTools.sh](https://github.com/mrfdev/1MB/blob/master/Resources/Spigot/1MB-BuildTools.sh)
 
 ## Support?
 
