@@ -1,0 +1,1 @@
+https://github.com/mrfdev/1MB/blob/master/Resources/LWC/1MB-LWC.sh
