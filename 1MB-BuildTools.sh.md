@@ -27,4 +27,4 @@ You can view the source of the script here: [1MB-BuildTools.sh](https://github.c
 
 ## Support?
 
-You can request basic support here: [github.com/mrfdev/1MB/issues](https://github.com/mrfdev/1MB/issues)]
+You can request basic support here: [github.com/mrfdev/1MB/issues](https://github.com/mrfdev/1MB/issues)
