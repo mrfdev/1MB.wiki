@@ -1,0 +1,1 @@
+https://github.com/mrfdev/1MB/blob/master/Resources/MCF/1MB-MCF.sh
