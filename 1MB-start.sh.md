@@ -38,4 +38,4 @@ This is a bash shell script, made for mainly my macOS solutions, but updated to 
 
 The engines for the java edition of Minecraft require java, and not this, but the sibling shell script 1MB-minecraft.sh will check what's installed on the os (or not) and either uses it or reports back it can't use it (and hopefully links to some info on how to install it for that os).
 
-bash / screen / if that all works, it can remote get the jar file, and run it per the configuration to build a spigot jar for that version. 
+bash / screen / if that all works, it can try to fork a session of the jvm to the background, and run it per the configuration to start a Minecraft server (if it can't fork, it will just try to run the sibling script)
