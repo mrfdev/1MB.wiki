@@ -31,3 +31,11 @@ You can view the source of the start script here: [1MB-start.sh](https://github.
 ## Support?
 
 You can request basic support here: [github.com/mrfdev/1MB/issues](https://github.com/mrfdev/1MB/issues)
+
+## What it checks for
+
+This is a bash shell script, made for mainly my macOS solutions, but updated to work with Ubuntu, other operating systems .. eh, it's a gamble. If it doesn't work and you have a fix for a unified solution feel free to contribute.
+
+The engines for the java edition of Minecraft require java, and this script will check what's installed on the os (or not) and either uses it or reports back it can't use it (and hopefully links to some info on how to install it for that os).
+
+bash / java / if that all works, it can run the jvm per the configuration to start the minecraft server.
