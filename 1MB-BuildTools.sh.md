@@ -28,3 +28,11 @@ You can view the source of the script here: [1MB-BuildTools.sh](https://github.c
 ## Support?
 
 You can request basic support here: [github.com/mrfdev/1MB/issues](https://github.com/mrfdev/1MB/issues)
+
+## What it checks for
+
+This is a bash shell script, made for mainly my macOS solutions, but updated to work with Ubuntu, other operating systems .. eh, it's a gamble. If it doesn't work and you have a fix for a unified solution feel free to contribute.
+
+The buildtools.jar from Spigotmc requires git and java, and this shell script will check what's installed on the os (or not) and either uses it or reports back it can't use it (and hopefully links to some info on how to install it for that os).
+
+bash / perl / java / git / curl or wget, if that all works, it can remote get the jar file, and run it per the configuration to build a spigot jar for that version. 
