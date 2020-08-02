@@ -44,3 +44,9 @@ bash / screen / if that all works, it can try to fork a session of the jvm to th
 todo: for later
 
 A script that can not be run stand alone to start a Minecraft server as it requires the 1MB minecraft script. It will try to find screen and fork the session into the background. If that fails, it will try to start it normally (without forking). This helps you quickly start a server with your preferred configuration into the background (launch and close your shell). It is easy to drop in on any directory where a server jar. It's the parent script to 1MB's minecraft script (see above). This is made for my macOS, and made compatible with most Ubuntu versions. Works on Java 8 and 11, 64bit.
+
+## Update
+
+Some new info, it now lets you enter a short simple a-z word on startup, this will then be used as _serverName for screen/tmux.
+
+Added support for tmux - it will favor screen though. 
