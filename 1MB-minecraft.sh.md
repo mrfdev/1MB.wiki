@@ -39,3 +39,8 @@ This is a bash shell script, made for mainly my macOS solutions, but updated to 
 The engines for the java edition of Minecraft require java, and this script will check what's installed on the os (or not) and either uses it or reports back it can't use it (and hopefully links to some info on how to install it for that os).
 
 bash / java / if that all works, it can run the jvm per the configuration to start the minecraft server.
+
+## Home blob
+todo: for later
+
+A script that can be run stand alone to start a Minecraft server. If the jar's are found and it can detect the proper version of Java, it will try to load Paper, and falls back to Spigot. This helps you quickly start a server with your preferred configuration, and easy to drop in on any directory where a server jar. It's a sibling script to 1MB's start script (see below). This is made for my macOS, and made compatible with most Ubuntu versions. Works on Java 8 and 11, 64bit.
