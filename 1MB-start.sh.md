@@ -39,3 +39,8 @@ This is a bash shell script, made for mainly my macOS solutions, but updated to 
 The engines for the java edition of Minecraft require java, and not this, but the sibling shell script 1MB-minecraft.sh will check what's installed on the os (or not) and either uses it or reports back it can't use it (and hopefully links to some info on how to install it for that os).
 
 bash / screen / if that all works, it can try to fork a session of the jvm to the background, and run it per the configuration to start a Minecraft server (if it can't fork, it will just try to run the sibling script)
+
+## Home blob
+todo: for later
+
+A script that can not be run stand alone to start a Minecraft server as it requires the 1MB minecraft script. It will try to find screen and fork the session into the background. If that fails, it will try to start it normally (without forking). This helps you quickly start a server with your preferred configuration into the background (launch and close your shell). It is easy to drop in on any directory where a server jar. It's the parent script to 1MB's minecraft script (see above). This is made for my macOS, and made compatible with most Ubuntu versions. Works on Java 8 and 11, 64bit.
