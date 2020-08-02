@@ -36,3 +36,7 @@ This is a bash shell script, made for mainly my macOS solutions, but updated to 
 The buildtools.jar from Spigotmc requires git and java, and this shell script will check what's installed on the os (or not) and either uses it or reports back it can't use it (and hopefully links to some info on how to install it for that os).
 
 bash / perl / java / git / curl or wget, if that all works, it can remote get the jar file, and run it per the configuration to build a spigot jar for that version. 
+
+## Home blob 
+todo: for later..
+A script to automatically get BuildTools.jar from SpigotMC's website (if there's a newer one than what you already have), and check the prerequisites, and compare if there's a new Spigot jar to build for the latest revision available. This is made for my macOS, and made compatible with most Ubuntu versions. Works on Java 8 and 11, 64bit.
