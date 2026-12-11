@@ -3,7 +3,7 @@ Welcome to the 1MB wiki!
 I guess from here we will guide you to the individual pages.
 
 - [1MB-BuildTools.sh](https://github.com/mrfdev/1MB/wiki/1MB-BuildTools.sh)
-A script to automatically get BuildTools.jar from SpigotMC's website (if there's a newer one than what you already have), and checks the prerequisites, and compare if there's a new Spigot jar to build for the latest revision available. This is made for my macOS, and made compatible with most Ubuntu versions. Works on Java 8 to Java 17, 64bit.
+Deprecated helper for building Spigot's latest stable release or a revision selected with `--rev`. Use `--versions` to check the stable and newest published revisions without building. Builds require an installed JDK compatible with the selected revision. See the [Spigot README](https://github.com/mrfdev/1MB/blob/master/Resources/Spigot/README.md).
 
 - [1MB-UpdatePaper.sh](https://github.com/mrfdev/1MB/wiki/1MB-UpdatePaper.sh)
 A script to automatically get the latest Paper-build.jar from PaperMC's website (if there's a newer one than what you already have), and checks the prerequisites. It tries to backup the existing one (just in case), and renames it to work with the 1MB start/minecraft scripts. This is made for my macOS, and made compatible with most Ubuntu versions. Works on Java 8 to Java 17, 64bit.
