@@ -1,5 +1,3 @@
-# 1MB-BuildTools.sh
-
 > **Deprecated.** We migrated our servers to PaperMC. This helper remains available for occasional updates.
 
 ## Information
